@@ -1,0 +1,44 @@
+# ============ NetEntSec AutoLogin ============
+# 只提交这些文件
+# netentsec_autologin.py
+# ecosystem.config.js
+# README.md
+# .gitignore
+
+# ============ 排除之前项目残留 ============
+server.js
+package.json
+build.sh
+run.sh
+cookie.txt
+old_*.js
+old_*.html
+src/
+plugins/
+
+# ============ 临时/测试脚本 ============
+test_*.py
+check_*.py
+setup_*.py
+run_*.py
+verify_*.py
+remote_*.py
+*.html
+
+# ============ 系统/编辑器 ============
+.DS_Store
+Thumbs.db
+*.log
+
+# ============ Python ============
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.env
+
+# ============ IDE ============
+.idea/
+.vscode/
+*.swp
+*.tmp
